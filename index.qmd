@@ -1,0 +1,15 @@
+
+## Abstract {.unnumbered}
+
+This 8-chapter book outline translates 3GPP Release 20's RAN1 6G study (`FS_6G_Radio`, tracked in draft `TR 38.760-1` and framed by `TR 38.914` v20.1.0) into deployment realities, CapEx/OpEx impacts, site-grid reuse, and hardware migration paths toward Release 21 commercial deployments around 2030.
+
+
+---
+
+
+# Preface {.unnumbered}
+
+This is a Quarto book.
+
+To learn more about Quarto books visit <https://quarto.org/docs/books>.
+

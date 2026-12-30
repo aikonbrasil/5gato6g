@@ -1,0 +1,37 @@
+# Part I: Strategic Reality & Coexistence {.unnumbered}
+
+## Chapter 1: From 5G-Advanced to 6G — The Operator's Compass {.unnumbered}
+
+**Learning Goals:**
+
+- Separate Release 20 **5G-Advanced normative work** from Release 20 **6G study reports** (`TR 38.914` and the `TR 38.760-x` series).
+- Map 3GPP's Release 21 freeze timeline (Stage 2 in June 2028, Stage 3 in December 2028, commercial launches ~2030) to vendor RF/ASIC development cycles and operator RFP windows.
+
+**Core Sections:**
+
+1. Why 6G is an evolution from day one: avoiding the painful early-5G fragmentation.
+2. Reading `TR 38.914` v20.1.0 and draft `TR 38.760-1` as investment signals rather than frozen specs.
+3. Standalone (SA) vs. simplified migration options and core-network readiness (handoffs to `TR 23.801-01`).
+
+**Key Trade-offs:**
+
+- *Wait for Release 21 vs. invest in late 5G-Advanced (Rel-19/20):* holding CapEx risks capacity crunches in dense urban cores, while buying non-upgradable 5G-Advanced hardware strands radio-unit investments.
+- *Clean-slate 6G vs. legacy interoperability:* removing legacy baggage lowers RAN complexity and UE capability signaling, but complicates smooth user fallback onto existing 5G footprints.
+
+## Chapter 2: Mid-Band (FR3) Spectrum & 5G Macro Site-Grid Reuse {.unnumbered}
+
+**Learning Goals:**
+
+- Evaluate the propagation, link-budget, and coverage implications of upper mid-band spectrum (~6.4–7.1 GHz / FR3 and 10–10.5 GHz, linked to `TR 38.921`).
+- Quantify whether existing 5G C-band (`n78`) macro sites can be reused without costly site densification.
+
+**Core Sections:**
+
+1. Spectrum tiers from sub-1 GHz to above 100 GHz and multi-band aggregation reality.
+2. Co-siting 6G macro radios on 5G grids: uplink coverage limits, indoor penetration loss, and tower-load limits.
+3. Dynamic Spectrum Sharing (DSS) lessons learned from 4G to 5G and how 3GPP aims to improve 5G–6G coexistence.
+
+**Key Trade-offs:**
+
+- *Site-grid reuse vs. network densification:* reusing 5G macro spacing slashes civil-works CapEx and permitting time, but shifts heavy pressure onto massive MIMO beamforming gain and uplink link budgets.
+- *Wide contiguous carriers vs. RF front-end efficiency:* larger maximum channel bandwidths unlock peak throughput, yet drive up Power Amplifier (PA) energy draw, thermal loads, and antenna-panel weights on rooftops.

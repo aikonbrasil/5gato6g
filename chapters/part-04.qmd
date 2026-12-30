@@ -1,0 +1,18 @@
+# Part IV: Execution & Vendor Procurement {.unnumbered}
+
+## Chapter 8: The 2026–2030 Migration Playbook & Vendor Checklist {.unnumbered}
+
+**Learning Goals:**
+
+- Translate Release 20 study outputs into actionable hardware RFP questions, spectrum-auction readiness checks, and transport upgrade plans.
+- Track cross-working-group handoffs (RAN1 to RAN2/RAN3/RAN4) so network plans do not hit surprises in Release 21.
+
+**Core Sections:**
+
+1. Phased modernization checklist (2026–2028 Rel-20/21 tracking; 2029–2030 commercial pilots).
+2. Questions to ask RAN and chipset vendors today (FR3 panel readiness, idle power curves, AI fallback architecture, fronthaul headroom).
+3. Risk matrix: what is likely to ship in Release 21 day one vs. what slips to Release 22+.
+
+**Key Trade-offs:**
+
+- *First-mover positioning vs. ecosystem maturity:* launching early Release 21 footprints builds brand leadership in dense metros, while waiting for Release 22+ yields cheaper, lower-power UEs and mature multi-vendor interoperability.

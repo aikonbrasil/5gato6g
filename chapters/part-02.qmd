@@ -1,0 +1,55 @@
+# Part II: Hardware, Energy & Lean Air-Interface Decisions {.unnumbered}
+
+## Chapter 3: The Lean, Simplified Air Interface (TCO & Complexity Reduction) {.unnumbered}
+
+**Learning Goals:**
+
+- Translate RAN1's "system simplification" mandate—fewer configuration options, reduced always-on signaling, and streamlined UE capability reporting—into real operational cost savings.
+- Identify which 5G-Advanced features are likely to be pruned rather than carried forward.
+
+**Core Sections:**
+
+1. Why 5G NR's configuration sprawl drove up RAN testing, tuning, and chipset validation costs.
+2. Sparse synchronization signals, lean carrier design, and on-demand reference signaling.
+3. Waveform and duplexing pragmatism: what sub-band/dynamic TDD means for interference planning between adjacent operators.
+
+**Key Trade-offs:**
+
+- *Peak flexibility vs. operational simplicity:* offering multiple numerologies, frame patterns, and waveform modes maximizes theoretical adaptability, whereas a lean baseline cuts lab-testing cycles, OPEX, and device BOM costs.
+- *Fast initial access vs. deep network sleep:* shorter synchronization periodicities improve handover and access latency, while sparser periodicities let base stations shut down RF chains longer during empty and partial load.
+
+## Chapter 4: Network & Device Energy Efficiency as a First-Class KPI {.unnumbered}
+
+**Learning Goals:**
+
+- Apply `TR 38.914`'s shift toward quantitative energy-efficiency KPIs—explicitly evaluating **empty-load and partial-load** regimes rather than only peak throughput.
+- Build a realistic power-budget model spanning Radio Units (RUs), baseband compute, and UE batteries.
+
+**Core Sections:**
+
+1. Where operator energy actually goes: 24/7 idle/low-load power vs. busy-hour peaks.
+2. Time-, frequency-, spatial-, and power-domain sleep modes at the radio unit.
+3. UE battery preservation under high bandwidths and large antenna counts.
+
+**Key Trade-offs:**
+
+- *Aggressive energy saving vs. latency and SLA resilience:* deep hardware shutdowns cut electricity OpEx dramatically, yet wake-up delays complicate bursty traffic, ultra-low-latency slices, and emergency readiness.
+- *Capacity headroom vs. power proportionality:* provisioning massive antenna arrays for peak busy hours inflates idle static power unless hardware can gracefully turn off sub-arrays and transceivers.
+
+## Chapter 5: Scaling Massive MIMO, Distributed Sites & Fronthaul {.unnumbered}
+
+**Learning Goals:**
+
+- Assess the deployment readiness of larger antenna arrays, multi-TRP coordination, and cell-free/distributed MIMO architectures.
+- Size transport and fronthaul (low-layer split) networks for 6G traffic and sensing loads.
+
+**Core Sections:**
+
+1. Moving beyond 32T/64T C-band panels: physical aperture, wind loading, and thermal envelopes on urban macros.
+2. CSI acquisition and beam-management overhead at scale—how much bandwidth is left for paying traffic?
+3. Centralized baseband vs. distributed RU processing and synchronization tolerances (including GNSS-free timing needs).
+
+**Key Trade-offs:**
+
+- *Array gain vs. pilot/feedback overhead:* more spatial streams and TRPs raise capacity, yet SRS/CSI-RS overhead and UE reporting eat into net throughput and battery life.
+- *Coherent joint transmission vs. fronthaul cost:* coordinating neighboring sites boosts cell-edge rates and sensing precision, but demands tighter fiber latency, bandwidth, and timing budgets.

@@ -1,0 +1,37 @@
+# Part III: New Revenue Services & Convergence {.unnumbered}
+
+## Chapter 6: Pragmatic AI/ML in the RAN — Hype vs. Field Value {.unnumbered}
+
+**Learning Goals:**
+
+- Distinguish high-ROI, RAN1-backed AI/ML use cases (e.g., CSI compression, beam prediction, mobility) from marketing hype.
+- Plan for multi-vendor interoperability, model lifecycle management, and fallback modes in a live network.
+
+**Core Sections:**
+
+1. Transitioning from 5G-Advanced single-sided ML features to 6G's common data-collection, inference, and monitoring framework.
+2. Two-sided (UE–base station) model collaboration: validation burdens and multi-vendor testing.
+3. Compute energy accounting: proving AI inference consumes less power than the RF/baseband resources it saves.
+
+**Key Trade-offs:**
+
+- *Proprietary performance vs. cross-vendor interoperability:* vendor-specific models perform best in controlled trials, while standardized two-sided interfaces slow innovation but prevent vendor lock-in.
+- *Automation gains vs. explainability and fallback:* AI-driven scheduling/beamforming cuts manual optimization work, yet operators still require deterministic non-AI fallbacks when environments shift unexpectedly.
+
+## Chapter 7: ISAC & TN–NTN Convergence — New Footprints and Business Cases {.unnumbered}
+
+**Learning Goals:**
+
+- Understand what Integrated Sensing and Communication (ISAC) adds to a macro grid (detection, ranging, localization) and where it hits physical or regulatory limits.
+- Evaluate Terrestrial–Non-Terrestrial Network (TN–NTN) convergence for rural coverage, maritime/aviation, and disaster resilience.
+
+**Core Sections:**
+
+1. ISAC deployment topologies (mono-static vs. multi-static) and reusing commercial spectrum for sensing.
+2. Privacy, regulatory guardrails, and spectrum-sharing overhead for dual-purpose networks.
+3. Unified TN–NTN modem and air-interface goals vs. satellite-specific link-budget realities.
+
+**Key Trade-offs:**
+
+- *Sensing accuracy vs. paying communication capacity:* dedicating wider bandwidth, denser pilots, or quiet periods sharpens sensing estimates at the direct expense of user throughput.
+- *Unified TN–NTN hardware vs. link-specific efficiency:* reusing one chipset/air interface across LEO satellites and urban macros lowers device costs, while huge propagation delays and Doppler shifts penalize purely terrestrial assumptions.
